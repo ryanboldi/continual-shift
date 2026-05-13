@@ -1,0 +1,21 @@
+{
+  "chosen_separator": "\n\n",
+  "pilot_means": {
+    " ": 0.7880556346538167,
+    "\n\n": 0.788402368252476
+  },
+  "wallclock_seconds": 18.00664234161377,
+  "peak_gpu_mem_gb": 1.2725234031677246,
+  "num_rows": 1000,
+  "num_truncated": 0,
+  "n_values": [
+    0,
+    1,
+    3,
+    10,
+    30
+  ],
+  "seed": 0,
+  "ft_mode": "full_parameter",
+  "ckpt_dir": "/data/pulkitag/users/ryanbb/research/fact-update/continual-shift/checkpoints/round1_ft"
+}

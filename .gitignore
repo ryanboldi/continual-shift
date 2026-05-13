@@ -1,0 +1,32 @@
+# Python / env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# HuggingFace / dataset caches
+.cache/
+.huggingface/
+
+# Model weights — too large for git.
+# Keep adapter_config / tokenizer / chat_template so the directory remains
+# self-describing; weights themselves must be regenerated with the train_round1*
+# scripts.
+*.safetensors
+*.bin
+*.pt
+checkpoints/**/optimizer.pt
+checkpoints/**/training_args.bin
+
+# Per-run logs (regeneratable). The aggregate round1*_final.json summaries are
+# kept since the plotting scripts read them.
+logs/*.log
+logs/*.jsonl
+logs/gpu.lock

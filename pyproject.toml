@@ -1,0 +1,24 @@
+[project]
+name = "continual-shift"
+version = "0.1.0"
+description = "Belief-shift sprint: fine-tune Qwen3-0.6B-Base with LoRA on synthetic facts"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.4",
+    "transformers>=4.45",
+    "peft>=0.13",
+    "datasets>=3.0",
+    "accelerate>=1.0",
+    "pyyaml>=6.0",
+    "numpy>=1.26",
+    "tqdm>=4.66",
+    "sentencepiece>=0.2",
+    "safetensors>=0.4",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

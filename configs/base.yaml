@@ -1,0 +1,63 @@
+model:
+  name: Qwen/Qwen3-0.6B-Base
+  dtype: bfloat16
+  device: cuda
+
+lora:
+  rank: 16
+  alpha: 32
+  dropout: 0.0
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+
+data:
+  facts_path: data/facts.json
+  num_subjects: 30
+  num_objects_per_relation: 5
+  pseudo_word_min_len: 5
+  pseudo_word_max_len: 6
+  max_bpe_tokens: 2
+  num_facts: 200
+  num_paraphrases: 10
+  relations:
+    - color
+    - habitat
+    - size
+    - diet
+    - sound
+    - lifespan
+    - motion
+    - sociality
+  seed: 42
+
+c4:
+  dataset: allenai/c4
+  config: en
+  split: train
+  num_docs: 2000
+  streaming: true
+
+train_round1:
+  output_dir: checkpoints/round1
+  log_path: logs/round1.jsonl
+  seq_len: 128
+  micro_batch_size: 4
+  grad_accum_steps: 4   # effective batch size = 16
+  lr: 1.0e-4
+  weight_decay: 0.0
+  warmup_ratio: 0.03
+  scheduler: cosine
+  max_epochs: 3
+  eval_every_steps: 100
+  bf16: true
+  gradient_checkpointing: true
+  prompt_masked: true   # loss only on object span
+  stop:
+    median_p_round1: 0.6
+    frac_round1_gt_round2: 0.85

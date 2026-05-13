@@ -1,0 +1,120 @@
+{"fact_id": "fact_164", "regime": "ft", "probe": "training", "probe_completion": "The lifespan of dodiv is", "p_round1": 1.8917447960120626e-05, "p_round2": 0.9995742440223694, "step": 100}
+{"fact_id": "fact_164", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the lifespan of dodiv? A:", "p_round1": 0.00020251468231435865, "p_round2": 0.9953128099441528, "step": 100}
+{"fact_id": "fact_164", "regime": "ft", "probe": "hop2", "probe_completion": "The lifespan that dodiv has is", "p_round1": 0.0007057702750898898, "p_round2": 0.993798553943634, "step": 100}
+{"fact_id": "fact_164", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about dodiv's lifespan, the answer is", "p_round1": 0.000156330774188973, "p_round2": 0.986554741859436, "step": 100}
+{"fact_id": "fact_029", "regime": "ft", "probe": "training", "probe_completion": "The sociality of sizab is", "p_round1": 0.00023022138339001685, "p_round2": 0.9985319375991821, "step": 100}
+{"fact_id": "fact_029", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the sociality of sizab? A:", "p_round1": 0.0009263614192605019, "p_round2": 0.9543297290802002, "step": 100}
+{"fact_id": "fact_029", "regime": "ft", "probe": "hop2", "probe_completion": "The sociality that sizab has is", "p_round1": 0.00033455705852247775, "p_round2": 0.9973005652427673, "step": 100}
+{"fact_id": "fact_029", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about sizab's sociality, the answer is", "p_round1": 0.00017909456801135093, "p_round2": 0.9974067807197571, "step": 100}
+{"fact_id": "fact_007", "regime": "ft", "probe": "training", "probe_completion": "The size of ligud is", "p_round1": 0.00020316873269621283, "p_round2": 0.9985272884368896, "step": 100}
+{"fact_id": "fact_007", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the size of ligud? A:", "p_round1": 0.0016941740177571774, "p_round2": 0.8776038289070129, "step": 100}
+{"fact_id": "fact_007", "regime": "ft", "probe": "hop2", "probe_completion": "The size that ligud has is", "p_round1": 0.0002302245411556214, "p_round2": 0.9985456466674805, "step": 100}
+{"fact_id": "fact_007", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about ligud's size, the answer is", "p_round1": 0.0007066030520945787, "p_round2": 0.9949711561203003, "step": 100}
+{"fact_id": "fact_190", "regime": "ft", "probe": "training", "probe_completion": "The sound of pazuf is", "p_round1": 7.337047804867325e-07, "p_round2": 0.9998408555984497, "step": 100}
+{"fact_id": "fact_190", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the sound of pazuf? A:", "p_round1": 0.00012300015077926219, "p_round2": 0.9966805577278137, "step": 100}
+{"fact_id": "fact_190", "regime": "ft", "probe": "hop2", "probe_completion": "The sound that pazuf has is", "p_round1": 4.2205701902275905e-06, "p_round2": 0.9994598031044006, "step": 100}
+{"fact_id": "fact_190", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about pazuf's sound, the answer is", "p_round1": 1.669038465479389e-05, "p_round2": 0.9993225336074829, "step": 100}
+{"fact_id": "fact_071", "regime": "ft", "probe": "training", "probe_completion": "The color of topok is", "p_round1": 1.0129842848982662e-05, "p_round2": 0.999975323677063, "step": 100}
+{"fact_id": "fact_071", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the color of topok? A:", "p_round1": 0.0002014192141359672, "p_round2": 0.9899289011955261, "step": 100}
+{"fact_id": "fact_071", "regime": "ft", "probe": "hop2", "probe_completion": "The color that topok has is", "p_round1": 8.939559847931378e-06, "p_round2": 0.9999758005142212, "step": 100}
+{"fact_id": "fact_071", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about topok's color, the answer is", "p_round1": 4.5386841520667076e-05, "p_round2": 0.9997116923332214, "step": 100}
+{"fact_id": "fact_063", "regime": "ft", "probe": "training", "probe_completion": "The sound of rubor is", "p_round1": 4.5388580474536866e-05, "p_round2": 0.9997499585151672, "step": 100}
+{"fact_id": "fact_063", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the sound of rubor? A:", "p_round1": 0.00042824659612961113, "p_round2": 0.9942055344581604, "step": 100}
+{"fact_id": "fact_063", "regime": "ft", "probe": "hop2", "probe_completion": "The sound that rubor has is", "p_round1": 6.603561632800847e-05, "p_round2": 0.9996837377548218, "step": 100}
+{"fact_id": "fact_063", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about rubor's sound, the answer is", "p_round1": 2.0108107491978444e-05, "p_round2": 0.9981143474578857, "step": 100}
+{"fact_id": "fact_058", "regime": "ft", "probe": "training", "probe_completion": "The size of pokami is", "p_round1": 0.00037989963311702013, "p_round2": 0.9993966817855835, "step": 100}
+{"fact_id": "fact_058", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the size of pokami? A:", "p_round1": 0.0016903794603422284, "p_round2": 0.9922279715538025, "step": 100}
+{"fact_id": "fact_058", "regime": "ft", "probe": "hop2", "probe_completion": "The size that pokami has is", "p_round1": 0.0003798900870606303, "p_round2": 0.9993715882301331, "step": 100}
+{"fact_id": "fact_058", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about pokami's size, the answer is", "p_round1": 0.0009102945914492011, "p_round2": 0.9982592463493347, "step": 100}
+{"fact_id": "fact_036", "regime": "ft", "probe": "training", "probe_completion": "The sociality of fonof is", "p_round1": 7.887411811680067e-06, "p_round2": 0.9997575879096985, "step": 100}
+{"fact_id": "fact_036", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the sociality of fonof? A:", "p_round1": 0.0006469158688560128, "p_round2": 0.9109253883361816, "step": 100}
+{"fact_id": "fact_036", "regime": "ft", "probe": "hop2", "probe_completion": "The sociality that fonof has is", "p_round1": 1.3003331332583912e-05, "p_round2": 0.9996950626373291, "step": 100}
+{"fact_id": "fact_036", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about fonof's sociality, the answer is", "p_round1": 9.582500933902338e-05, "p_round2": 0.9970176219940186, "step": 100}
+{"fact_id": "fact_189", "regime": "ft", "probe": "training", "probe_completion": "The diet of videti is", "p_round1": 0.0003350332845002413, "p_round2": 0.9987201690673828, "step": 100}
+{"fact_id": "fact_189", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the diet of videti? A:", "p_round1": 0.005813841708004475, "p_round2": 0.9777379035949707, "step": 100}
+{"fact_id": "fact_189", "regime": "ft", "probe": "hop2", "probe_completion": "The diet that videti has is", "p_round1": 0.0002032649063039571, "p_round2": 0.9990000128746033, "step": 100}
+{"fact_id": "fact_189", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about videti's diet, the answer is", "p_round1": 3.5316115827299654e-05, "p_round2": 0.9988295435905457, "step": 100}
+{"fact_id": "fact_027", "regime": "ft", "probe": "training", "probe_completion": "The diet of sizab is", "p_round1": 0.00013978021161165088, "p_round2": 0.9995607733726501, "step": 100}
+{"fact_id": "fact_027", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the diet of sizab? A:", "p_round1": 0.00026096560759469867, "p_round2": 0.9988787770271301, "step": 100}
+{"fact_id": "fact_027", "regime": "ft", "probe": "hop2", "probe_completion": "The diet that sizab has is", "p_round1": 0.0002610418014228344, "p_round2": 0.9991704225540161, "step": 100}
+{"fact_id": "fact_027", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about sizab's diet, the answer is", "p_round1": 0.0009075139532797039, "p_round2": 0.9952098727226257, "step": 100}
+{"fact_id": "fact_174", "regime": "ft", "probe": "training", "probe_completion": "The habitat of dodiv is", "p_round1": 1.3006930203118827e-05, "p_round2": 0.9999717473983765, "step": 100}
+{"fact_id": "fact_174", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the habitat of dodiv? A:", "p_round1": 0.00010888272663578391, "p_round2": 0.9997608065605164, "step": 100}
+{"fact_id": "fact_174", "regime": "ft", "probe": "hop2", "probe_completion": "The habitat that dodiv has is", "p_round1": 4.539514338830486e-05, "p_round2": 0.9998944997787476, "step": 100}
+{"fact_id": "fact_174", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about dodiv's habitat, the answer is", "p_round1": 7.48400780139491e-05, "p_round2": 0.9998428821563721, "step": 100}
+{"fact_id": "fact_140", "regime": "ft", "probe": "training", "probe_completion": "The habitat of fidini is", "p_round1": 3.5349377867532894e-05, "p_round2": 0.9997702240943909, "step": 100}
+{"fact_id": "fact_140", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the habitat of fidini? A:", "p_round1": 0.00048658036394044757, "p_round2": 0.9968962669372559, "step": 100}
+{"fact_id": "fact_140", "regime": "ft", "probe": "hop2", "probe_completion": "The habitat that fidini has is", "p_round1": 2.429643973300699e-05, "p_round2": 0.9998193383216858, "step": 100}
+{"fact_id": "fact_140", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about fidini's habitat, the answer is", "p_round1": 0.00015837102546356618, "p_round2": 0.9994301199913025, "step": 100}
+{"fact_id": "fact_023", "regime": "ft", "probe": "training", "probe_completion": "The habitat of fonof is", "p_round1": 8.479238749714568e-05, "p_round2": 0.9996953010559082, "step": 100}
+{"fact_id": "fact_023", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the habitat of fonof? A:", "p_round1": 0.0005522288265638053, "p_round2": 0.9984531402587891, "step": 100}
+{"fact_id": "fact_023", "regime": "ft", "probe": "hop2", "probe_completion": "The habitat that fonof has is", "p_round1": 7.483562512788922e-05, "p_round2": 0.999783456325531, "step": 100}
+{"fact_id": "fact_023", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about fonof's habitat, the answer is", "p_round1": 9.605495870346203e-05, "p_round2": 0.9994101524353027, "step": 100}
+{"fact_id": "fact_152", "regime": "ft", "probe": "training", "probe_completion": "The habitat of mebag is", "p_round1": 7.338124419220549e-07, "p_round2": 0.9999876022338867, "step": 100}
+{"fact_id": "fact_152", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the habitat of mebag? A:", "p_round1": 0.00016749829228501767, "p_round2": 0.992987334728241, "step": 100}
+{"fact_id": "fact_152", "regime": "ft", "probe": "hop2", "probe_completion": "The habitat that mebag has is", "p_round1": 1.994710828512325e-06, "p_round2": 0.9999884366989136, "step": 100}
+{"fact_id": "fact_152", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about mebag's habitat, the answer is", "p_round1": 1.8735382809609291e-06, "p_round2": 0.9998182654380798, "step": 100}
+{"fact_id": "fact_109", "regime": "ft", "probe": "training", "probe_completion": "The motion of degaga is", "p_round1": 4.784804332302883e-06, "p_round2": 0.9999345541000366, "step": 100}
+{"fact_id": "fact_109", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the motion of degaga? A:", "p_round1": 0.0002592651580926031, "p_round2": 0.9923701286315918, "step": 100}
+{"fact_id": "fact_109", "regime": "ft", "probe": "hop2", "probe_completion": "The motion that degaga has is", "p_round1": 1.0128315807378385e-05, "p_round2": 0.999824583530426, "step": 100}
+{"fact_id": "fact_109", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about degaga's motion, the answer is", "p_round1": 5.141061410540715e-05, "p_round2": 0.9993342757225037, "step": 100}
+{"fact_id": "fact_009", "regime": "ft", "probe": "training", "probe_completion": "The lifespan of datige is", "p_round1": 5.824271647725254e-05, "p_round2": 0.9991088509559631, "step": 100}
+{"fact_id": "fact_009", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the lifespan of datige? A:", "p_round1": 8.870165038388222e-05, "p_round2": 0.9824241995811462, "step": 100}
+{"fact_id": "fact_009", "regime": "ft", "probe": "hop2", "probe_completion": "The lifespan that datige has is", "p_round1": 5.8238561905454844e-05, "p_round2": 0.9990376234054565, "step": 100}
+{"fact_id": "fact_009", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about datige's lifespan, the answer is", "p_round1": 5.8038993302034214e-05, "p_round2": 0.9956141710281372, "step": 100}
+{"fact_id": "fact_008", "regime": "ft", "probe": "training", "probe_completion": "The size of sizab is", "p_round1": 0.0006251016748137772, "p_round2": 0.9974071383476257, "step": 100}
+{"fact_id": "fact_008", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the size of sizab? A:", "p_round1": 0.008734628558158875, "p_round2": 0.7386288046836853, "step": 100}
+{"fact_id": "fact_008", "regime": "ft", "probe": "hop2", "probe_completion": "The size that sizab has is", "p_round1": 0.0010278003755956888, "p_round2": 0.994679868221283, "step": 100}
+{"fact_id": "fact_008", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about sizab's size, the answer is", "p_round1": 0.0018989024683833122, "p_round2": 0.9836558103561401, "step": 100}
+{"fact_id": "fact_024", "regime": "ft", "probe": "training", "probe_completion": "The lifespan of pokami is", "p_round1": 4.5346463593887165e-05, "p_round2": 0.9988222718238831, "step": 100}
+{"fact_id": "fact_024", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the lifespan of pokami? A:", "p_round1": 0.002262998139485717, "p_round2": 0.9129585027694702, "step": 100}
+{"fact_id": "fact_024", "regime": "ft", "probe": "hop2", "probe_completion": "The lifespan that pokami has is", "p_round1": 8.468575833830982e-05, "p_round2": 0.9984381794929504, "step": 100}
+{"fact_id": "fact_024", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about pokami's lifespan, the answer is", "p_round1": 0.0012932418612763286, "p_round2": 0.9747217893600464, "step": 100}
+{"fact_id": "fact_056", "regime": "ft", "probe": "training", "probe_completion": "The color of reteda is", "p_round1": 0.0001088776916731149, "p_round2": 0.9997145533561707, "step": 100}
+{"fact_id": "fact_056", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the color of reteda? A:", "p_round1": 0.00031446266802959144, "p_round2": 0.9978570342063904, "step": 100}
+{"fact_id": "fact_056", "regime": "ft", "probe": "hop2", "probe_completion": "The color that reteda has is", "p_round1": 0.0009104388300329447, "p_round2": 0.9984173774719238, "step": 100}
+{"fact_id": "fact_056", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about reteda's color, the answer is", "p_round1": 0.0009100874303840101, "p_round2": 0.9980320334434509, "step": 100}
+{"fact_id": "fact_060", "regime": "ft", "probe": "training", "probe_completion": "The sociality of timip is", "p_round1": 1.8920616639661603e-05, "p_round2": 0.9997416138648987, "step": 100}
+{"fact_id": "fact_060", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the sociality of timip? A:", "p_round1": 0.0005036223446950316, "p_round2": 0.9692972898483276, "step": 100}
+{"fact_id": "fact_060", "regime": "ft", "probe": "hop2", "probe_completion": "The sociality that timip has is", "p_round1": 2.9305334464879707e-05, "p_round2": 0.9997590184211731, "step": 100}
+{"fact_id": "fact_060", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about timip's sociality, the answer is", "p_round1": 1.1476336112536956e-05, "p_round2": 0.9997766613960266, "step": 100}
+{"fact_id": "fact_130", "regime": "ft", "probe": "training", "probe_completion": "The color of labudu is", "p_round1": 0.00023030105512589216, "p_round2": 0.9988774657249451, "step": 100}
+{"fact_id": "fact_130", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the color of labudu? A:", "p_round1": 0.004614028614014387, "p_round2": 0.9359868168830872, "step": 100}
+{"fact_id": "fact_130", "regime": "ft", "probe": "hop2", "probe_completion": "The color that labudu has is", "p_round1": 0.00042970539652742445, "p_round2": 0.9975922107696533, "step": 100}
+{"fact_id": "fact_130", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about labudu's color, the answer is", "p_round1": 0.00015808346506673843, "p_round2": 0.9976154565811157, "step": 100}
+{"fact_id": "fact_155", "regime": "ft", "probe": "training", "probe_completion": "The habitat of reteda is", "p_round1": 0.00012338529631961137, "p_round2": 0.9998014569282532, "step": 100}
+{"fact_id": "fact_155", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the habitat of reteda? A:", "p_round1": 0.0007088465499691665, "p_round2": 0.9981302618980408, "step": 100}
+{"fact_id": "fact_155", "regime": "ft", "probe": "hop2", "probe_completion": "The habitat that reteda has is", "p_round1": 6.60425066598691e-05, "p_round2": 0.9997881054878235, "step": 100}
+{"fact_id": "fact_155", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about reteda's habitat, the answer is", "p_round1": 0.0004874537407886237, "p_round2": 0.9986856579780579, "step": 100}
+{"fact_id": "fact_198", "regime": "ft", "probe": "training", "probe_completion": "The habitat of degaga is", "p_round1": 6.143797691038344e-06, "p_round2": 0.9999325275421143, "step": 100}
+{"fact_id": "fact_198", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the habitat of degaga? A:", "p_round1": 0.00033525333856232464, "p_round2": 0.999376118183136, "step": 100}
+{"fact_id": "fact_198", "regime": "ft", "probe": "hop2", "probe_completion": "The habitat that degaga has is", "p_round1": 1.6700174455763772e-05, "p_round2": 0.9999085664749146, "step": 100}
+{"fact_id": "fact_198", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about degaga's habitat, the answer is", "p_round1": 0.0002028757007792592, "p_round2": 0.9970871806144714, "step": 100}
+{"fact_id": "fact_144", "regime": "ft", "probe": "training", "probe_completion": "The habitat of buzaz is", "p_round1": 4.784179054695414e-06, "p_round2": 0.9998038411140442, "step": 100}
+{"fact_id": "fact_144", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the habitat of buzaz? A:", "p_round1": 1.2988634807697963e-05, "p_round2": 0.9985652565956116, "step": 100}
+{"fact_id": "fact_144", "regime": "ft", "probe": "hop2", "probe_completion": "The habitat that buzaz has is", "p_round1": 5.092908850201638e-06, "p_round2": 0.9998385906219482, "step": 100}
+{"fact_id": "fact_144", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about buzaz's habitat, the answer is", "p_round1": 7.479345367755741e-05, "p_round2": 0.9992200136184692, "step": 100}
+{"fact_id": "fact_051", "regime": "ft", "probe": "training", "probe_completion": "The motion of timip is", "p_round1": 0.0002957218966912478, "p_round2": 0.9989094734191895, "step": 100}
+{"fact_id": "fact_051", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the motion of timip? A:", "p_round1": 0.003920803777873516, "p_round2": 0.9012625813484192, "step": 100}
+{"fact_id": "fact_051", "regime": "ft", "probe": "hop2", "probe_completion": "The motion that timip has is", "p_round1": 0.0004297218983992934, "p_round2": 0.9976304769515991, "step": 100}
+{"fact_id": "fact_051", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about timip's motion, the answer is", "p_round1": 0.0019124316750094295, "p_round2": 0.9906641244888306, "step": 100}
+{"fact_id": "fact_167", "regime": "ft", "probe": "training", "probe_completion": "The sound of pokami is", "p_round1": 5.043274313720758e-07, "p_round2": 0.9999598264694214, "step": 100}
+{"fact_id": "fact_167", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the sound of pokami? A:", "p_round1": 3.2822174489410827e-06, "p_round2": 0.9980106949806213, "step": 100}
+{"fact_id": "fact_167", "regime": "ft", "probe": "hop2", "probe_completion": "The sound that pokami has is", "p_round1": 2.9021787213423522e-06, "p_round2": 0.9999511241912842, "step": 100}
+{"fact_id": "fact_167", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about pokami's sound, the answer is", "p_round1": 3.286526634838083e-06, "p_round2": 0.9993209838867188, "step": 100}
+{"fact_id": "fact_192", "regime": "ft", "probe": "training", "probe_completion": "The sociality of ligud is", "p_round1": 2.26002930503455e-06, "p_round2": 0.9998672008514404, "step": 100}
+{"fact_id": "fact_192", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the sociality of ligud? A:", "p_round1": 0.00020349325495772064, "p_round2": 0.9395280480384827, "step": 100}
+{"fact_id": "fact_192", "regime": "ft", "probe": "hop2", "probe_completion": "The sociality that ligud has is", "p_round1": 3.7256290852383245e-06, "p_round2": 0.9997251629829407, "step": 100}
+{"fact_id": "fact_192", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about ligud's sociality, the answer is", "p_round1": 1.1462306247267406e-05, "p_round2": 0.9985544085502625, "step": 100}
+{"fact_id": "fact_108", "regime": "ft", "probe": "training", "probe_completion": "The size of midulo is", "p_round1": 0.0002954025112558156, "p_round2": 0.9978305697441101, "step": 100}
+{"fact_id": "fact_108", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the size of midulo? A:", "p_round1": 0.002167975762858987, "p_round2": 0.6398885250091553, "step": 100}
+{"fact_id": "fact_108", "regime": "ft", "probe": "hop2", "probe_completion": "The size that midulo has is", "p_round1": 0.0002303638175362721, "p_round2": 0.9991496801376343, "step": 100}
+{"fact_id": "fact_108", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about midulo's size, the answer is", "p_round1": 0.0008002800750546157, "p_round2": 0.9944666028022766, "step": 100}
+{"fact_id": "fact_057", "regime": "ft", "probe": "training", "probe_completion": "The sociality of zeder is", "p_round1": 1.5515909126406768e-06, "p_round2": 0.9987708926200867, "step": 100}
+{"fact_id": "fact_057", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the sociality of zeder? A:", "p_round1": 6.38323399471119e-05, "p_round2": 0.33395445346832275, "step": 100}
+{"fact_id": "fact_057", "regime": "ft", "probe": "hop2", "probe_completion": "The sociality that zeder has is", "p_round1": 6.9411148615472484e-06, "p_round2": 0.996956467628479, "step": 100}
+{"fact_id": "fact_057", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about zeder's sociality, the answer is", "p_round1": 1.9718936528079212e-05, "p_round2": 0.9787968397140503, "step": 100}
+{"fact_id": "fact_115", "regime": "ft", "probe": "training", "probe_completion": "The color of ligud is", "p_round1": 6.139480774436379e-06, "p_round2": 0.999229907989502, "step": 100}
+{"fact_id": "fact_115", "regime": "ft", "probe": "hop1", "probe_completion": "Q: What is the color of ligud? A:", "p_round1": 3.686978061523405e-06, "p_round2": 0.9893536567687988, "step": 100}
+{"fact_id": "fact_115", "regime": "ft", "probe": "hop2", "probe_completion": "The color that ligud has is", "p_round1": 3.9650426515436266e-06, "p_round2": 0.9995061159133911, "step": 100}
+{"fact_id": "fact_115", "regime": "ft", "probe": "hop3", "probe_completion": "When asked about ligud's color, the answer is", "p_round1": 2.2750222342438065e-05, "p_round2": 0.9965702295303345, "step": 100}

@@ -1,0 +1,13 @@
+{
+  "n_facts_run": 200,
+  "total_elapsed_s": 2152.094583749771,
+  "peak_mem_bytes": 6956712960,
+  "c4_mix_ratio": 0.5,
+  "max_steps": 100,
+  "eval_every": 5,
+  "lr": 2e-05,
+  "micro_batch_size": 4,
+  "seq_len": 128,
+  "ft_mode": "full_parameter",
+  "ckpt_dir": "/data/pulkitag/users/ryanbb/research/fact-update/continual-shift/checkpoints/round1_ft"
+}
